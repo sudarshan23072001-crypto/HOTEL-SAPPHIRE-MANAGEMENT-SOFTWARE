@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOTEL SAPPHIRE | Luxury Stays</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="logo">
+        <span>🏔</span>
+        <div>
+            <h2>HOTEL SAPPHIRE</h2>
+            <small>MCLEODGANJ, DHARAMSALA</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#rooms">Our Rooms</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#booking" class="nav-btn">Book Your Stay</a>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">WELCOME TO THE HIMALAYAS</span>
+
+        <h1>Escape to the<br>
+            <span>Beauty of Mountains</span>
+        </h1>
+
+        <p>
+            Experience luxury, comfort and unforgettable
+            hospitality surrounded by the majestic Himalayas.
+        </p>
+
+        <a href="#booking" class="primary-btn">Explore & Book Now →</a>
+
+        <div class="hero-info">
+            <span>✦ Premium Hospitality</span>
+            <span>✦ Mountain Views</span>
+            <span>✦ Luxury Stays</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- BOOKING FORM -->
+<section class="booking-section" id="booking">
+
+    <div class="section-heading">
+        <span class="eyebrow">RESERVATIONS</span>
+        <h2>Book Your Perfect Stay</h2>
+        <p>Plan your Himalayan getaway with us.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+        <div class="form-group">
+            <label>Check-in Date</label>
+            <input type="date" id="checkin" required>
+        </div>
+
+        <div class="form-group">
+            <label>Check-out Date</label>
+            <input type="date" id="checkout" required>
+        </div>
+
+        <div class="form-group">
+            <label>Adults</label>
+            <select id="adults">
+                <option value="1">1 Adult</option>
+                <option value="2" selected>2 Adults</option>
+                <option value="3">3 Adults</option>
+                <option value="4">4 Adults</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Children</label>
+            <select id="children">
+                <option value="0">No Children</option>
+                <option value="1">1 Child</option>
+                <option value="2">2 Children</option>
+                <option value="3">3 Children</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Room Type</label>
+            <select id="roomType">
+                <option value="Deluxe Room">Deluxe Room</option>
+                <option value="Luxury Suite">Luxury Suite</option>
+                <option value="Mountain Cottage">Mountain Cottage</option>
+                <option value="Presidential Suite">Presidential Suite</option>
+            </select>
+        </div>
+
+        <button type="submit" class="primary-btn book-btn">
+            Check Availability →
+        </button>
+
+    </form>
+
+    <p id="bookingMessage" class="message"></p>
+
+</section>
+
+
+<!-- ROOMS SECTION -->
+<section class="rooms-section" id="rooms">
+
+    <div class="section-heading">
+        <span class="eyebrow">STAY WITH US</span>
+        <h2>Our Luxury Accommodations</h2>
+        <p>Designed for comfort, relaxation and memorable experiences.</p>
+    </div>
+
+    <div class="room-grid">
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                 alt="Deluxe hotel room">
+            <div class="room-details">
+                <span class="room-label">COMFORT COLLECTION</span>
+                <h3>Deluxe Room</h3>
+                <p>Beautiful interiors, comfortable bedding and modern amenities.</p>
+                <div class="room-bottom">
+                    <strong>₹3,500 <small>/ night</small></strong>
+                    <button onclick="selectRoom('Deluxe Room')">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+                 alt="Luxury suite">
+            <div class="room-details">
+                <span class="room-label">LUXURY COLLECTION</span>
+                <h3>Luxury Suite</h3>
+                <p>Spacious accommodation with premium facilities and elegant decor.</p>
+                <div class="room-bottom">
+                    <strong>₹6,000 <small>/ night</small></strong>
+                    <button onclick="selectRoom('Luxury Suite')">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=900"
+                 alt="Mountain cottage">
+            <div class="room-details">
+                <span class="room-label">NATURE COLLECTION</span>
+                <h3>Mountain Cottage</h3>
+                <p>Private cottage surrounded by beautiful mountain landscapes.</p>
+                <div class="room-bottom">
+                    <strong>₹8,000 <small>/ night</small></strong>
+                    <button onclick="selectRoom('Mountain Cottage')">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=900"
+                 alt="Presidential suite">
+            <div class="room-details">
+                <span class="room-label">EXCLUSIVE COLLECTION</span>
+                <h3>Presidential Suite</h3>
+                <p>Ultimate luxury, expansive interiors and exclusive experiences.</p>
+                <div class="room-bottom">
+                    <strong>₹12,000 <small>/ night</small></strong>
+                    <button onclick="selectRoom('Presidential Suite')">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FACILITIES -->
+<section class="facilities">
+    <div class="section-heading">
+        <span class="eyebrow">EXPERIENCE MORE</span>
+        <h2>Hotel Facilities</h2>
+    </div>
+
+    <div class="facility-grid">
+        <div class="facility">🍽️ <h3>Multi-Cuisine Restaurant</h3></div>
+        <div class="facility">🏊 <h3>Swimming Pool</h3></div>
+        <div class="facility">💆 <h3>Spa & Wellness</h3></div>
+        <div class="facility">📶 <h3>Free Wi-Fi</h3></div>
+        <div class="facility">🚗 <h3>Free Parking</h3></div>
+        <div class="facility">🚕 <h3>Travel Assistance</h3></div>
+        <div class="facility">🏋️ <h3>Fitness Centre</h3></div>
+        <div class="facility">🛎️ <h3>24/7 Room Service</h3></div>
+    </div>
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+    <div class="section-heading">
+        <span class="eyebrow">VISUAL JOURNEY</span>
+        <h2>Discover Our World</h2>
+        <p>Explore beautiful moments from our hospitality experience.</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Mountain scenery">
+        <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=900" alt="Mountain cabin">
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900" alt="Nature">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Lake scenery">
+
+    </div>
+</section>
+
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews-section" id="reviews">
+
+    <div class="section-heading">
+        <span class="eyebrow">GUEST EXPERIENCES</span>
+        <h2>What Our Guests Say</h2>
+    </div>
+
+    <div id="reviewsList" class="reviews-grid"></div>
+
+    <div class="review-form">
+        <h3>Share Your Experience</h3>
+
+        <form id="reviewForm">
+
+            <input type="text" id="reviewName"
+                   placeholder="Your Name" required>
+
+            <select id="reviewRating">
+                <option value="5">★★★★★ - Excellent</option>
+                <option value="4">★★★★ - Very Good</option>
+                <option value="3">★★★ - Good</option>
+                <option value="2">★★ - Average</option>
+                <option value="1">★ - Poor</option>
+            </select>
+
+            <textarea id="reviewText"
+                      placeholder="Write your experience..."
+                      required></textarea>
+
+            <label class="upload-label">
+                Add Your Photo (Optional)
+                <input type="file" id="reviewImage" accept="image/*">
+            </label>
+
+            <button type="submit" class="primary-btn">
+                Submit Review
+            </button>
+
+        </form>
+    </div>
+</section>
+
+
+<!-- HOTEL IMAGE UPLOAD -->
+<section class="upload-section">
+    <div class="section-heading">
+        <span class="eyebrow">PERSONALISE YOUR WEBSITE</span>
+        <h2>Add Hotel Images</h2>
+        <p>Upload your own hotel, room and mountain photographs.</p>
+    </div>
+
+    <div class="upload-box">
+        <label for="hotelImages">
+            <span>📸</span>
+            <h3>Upload Your Images</h3>
+            <p>Click here to select multiple images</p>
+        </label>
+
+        <input type="file" id="hotelImages"
+               accept="image/*" multiple>
+
+        <div id="uploadedGallery" class="gallery-grid"></div>
+    </div>
+</section>
+
+
+<!-- PAYMENT AND BOOKING CONFIRMATION MODAL -->
+<div id="bookingModal" class="modal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" onclick="closeModal()">×</button>
+
+        <span class="eyebrow">RESERVATION SUMMARY</span>
+        <h2>Complete Your Booking</h2>
+
+        <div id="bookingSummary"></div>
+
+        <form id="paymentForm">
+
+            <h3>Guest Information</h3>
+
+            <input type="text" id="guestName"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="guestEmail"
+                   placeholder="Email Address" required>
+
+            <input type="tel" id="guestPhone"
+                   placeholder="Mobile Number (10 digits)"
+                   pattern="[6-9][0-9]{9}" required>
+
+            <h3>Payment Method</h3>
+
+            <select id="paymentMethod" required>
+                <option value="">Select Payment Method</option>
+                <option value="UPI">UPI</option>
+                <option value="Credit Card">Credit Card</option>
+                <option value="Debit Card">Debit Card</option>
+                <option value="Net Banking">Net Banking</option>
+                <option value="Pay at Hotel">Pay at Hotel</option>
+            </select>
+
+            <p id="paymentNote">
+                This is a demonstration payment system.
+            </p>
+
+            <button type="submit" class="primary-btn full-btn">
+                Confirm Reservation
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+
+<!-- ADMIN / MANAGEMENT DASHBOARD -->
+<section class="dashboard-section" id="dashboard">
+
+    <div class="section-heading">
+        <span class="eyebrow">HOTEL MANAGEMENT</span>
+        <h2>Reservation Dashboard</h2>
+        <p>View your reservations and manage guest checkouts.</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span>Total Bookings</span>
+            <h2 id="totalBookings">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Active Stays</span>
+            <h2 id="activeStays">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Completed Checkouts</span>
+            <h2 id="completedStays">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Total Revenue</span>
+            <h2 id="totalRevenue">₹0</h2>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Guest</th>
+                    <th>Room</th>
+                    <th>Check-in</th>
+                    <th>Check-out</th>
+                    <th>Amount</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookingTable"></tbody>
+        </table>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<footer id="contact">
+    <div class="footer-content">
+        <div>
+            <h2>HOTEL SAPPHIRE</h2>
+            <p>Experience the extraordinary beauty of the Himalayas.</p>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>Email: reservations@hotelsapphire.com</p>
+            <p>Phone: +91 95996 6513</p>
+            <p>McLeodganj, Dharamsala, Himachal Pradesh, India</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 HOTEL SAPPHIRE. All Rights Reserved.
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
